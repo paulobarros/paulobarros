@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40" role="img" aria-label="tmux statusbar footer">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .mode { font-size: 11px; font-weight: 700; fill: #0f1019; letter-spacing: 0.8px; }
+      .txt  { font-size: 11.5px; fill: #d8dcf0; }
+      .gold { font-size: 11.5px; font-weight: 700; fill: #f3b336; }
+      .muted { font-size: 11px; fill: #9499b7; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="40" fill="#141522"/>
+  <rect x="0" y="0" width="900" height="3" fill="#49256c"/>
+  <rect x="0" y="3" width="900" height="1.5" fill="#b07aff"/>
+
+  <!-- Mode badge -->
+  <rect x="14" y="11" width="68" height="20" fill="#99ff55"/>
+  <text x="48" y="25" text-anchor="middle" class="mono mode">ONLINE</text>
+
+  <text x="96" y="25" class="mono txt">Open Science &amp; Free Software</text>
+  <text x="315" y="25" class="mono" fill="#b07aff">│</text>
+  <text x="332" y="25" class="mono gold">paulobarros.com.br</text>
+
+  <image href="data:image/png;base64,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" x="765" y="9" width="22" height="22"/>
+  <text x="886" y="25" text-anchor="end" class="mono muted">JEQUIÉ-BA · UTF-8</text>
+</svg>
