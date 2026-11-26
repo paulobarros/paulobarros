@@ -26,7 +26,7 @@
 
 ### `01 //` About
 
-Hi! I'm **Paulo Barros** (`he/him`) — Biologist, PhD candidate in Animal Science (*Animal Breeding & Quantitative Genetics* at **UESB**, Brazil), and Data Scientist.  
+Hi! I'm **Paulo Barros** (`he/him`) — Biologist, PhD candidate in Animal Science (*Animal Breeding & Quantitative Genetics* at **UESB**, Brazil), Data Science Specialist (**UniAmérica**, 2026), and Data Scientist.  
 I work at the intersection of **statistics, genomics, ecology, civic open data, and Free & Open Source Software**, mostly building reproducible workflows, dashboards, and R packages with **R**, **Quarto**, and **Linux**.
 
 ---
