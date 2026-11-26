@@ -100,3 +100,5 @@ I work at the intersection of **statistics, genomics, ecology, civic open data, 
     <img src="assets/footer-tmux.svg" alt="ONLINE | Open Science & Free Software | paulobarros.com.br" width="100%">
   </a>
 </p>
+
+<!-- paulobarros.com.br -->
